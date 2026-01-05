@@ -1,0 +1,8 @@
+source "C:/Users/zh001/esp/v5.4/esp-idf/components/bootloader/Kconfig.projbuild"
+source "C:/Users/zh001/esp/v5.4/esp-idf/components/esp_app_format/Kconfig.projbuild"
+source "C:/Users/zh001/esp/v5.4/esp-idf/components/esp_rom/Kconfig.projbuild"
+source "C:/Users/zh001/esp/v5.4/esp-idf/components/esptool_py/Kconfig.projbuild"
+source "C:/Users/zh001/esp/v5.4/esp-idf/components/partition_table/Kconfig.projbuild"
+source "C:/Users/zh001/esp32_rgb_client/imu/Kconfig.projbuild"
+source "C:/Users/zh001/esp32_rgb_client/tcp/Kconfig.projbuild"
+source "C:/Espressif/frameworks/esp-idf-v5.4/examples/common_components/protocol_examples_common/Kconfig.projbuild"
